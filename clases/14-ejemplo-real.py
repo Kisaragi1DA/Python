@@ -10,8 +10,8 @@ class Model():
         print(f"Guardando {self.tabla} en BBDD")
 
     @classmethod
-    def buscar_por_id(self, _id):
-        print(f"Buscando por id {_id} en la tabla {self.tabla}")
+    def buscar_por_id(cls, _id):
+        print(f"Buscando por id {_id} en la tabla {cls.tabla}")
 
 
 class Usuario(Model):
