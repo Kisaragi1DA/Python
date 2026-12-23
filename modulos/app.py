@@ -1,5 +1,5 @@
 # Importo funciones de otro archivo que tenga
-from usuarios.impuestos.utilidades import guardar, pagando_impuestos
+from usuarios.impuestos.utilidades import guardar, pagando_impuestos  # Import absoluto
 
 guardar()  # Priorizar solo importar las funciones que necesite para que no se interpongan a las de mi archivo
 
@@ -15,3 +15,5 @@ pagando_impuestos()
 
 # Si queremos hacer subpaquetes repetimos el proceo y ahora referenciasmos
 # usuarios (paquete) acciones (subpaquete) utilidades (modulo)
+
+print(__name__)

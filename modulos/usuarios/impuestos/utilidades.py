@@ -1,4 +1,4 @@
-from ..gestion.crud import guardar
+from ..gestion.crud import guardar  # Import relativo
 
 
 def pagando_impuestos():
